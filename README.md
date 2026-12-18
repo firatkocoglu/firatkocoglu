@@ -11,7 +11,7 @@ With a background in Industrial Engineering and Economics—and currently comple
 
 ### 🚀 What I'm Currently Working On
 
-- **Castellan** — *Browser-Based Medieval Strategy Game*
+- **Sovran Realms** — *Browser-Based Medieval Strategy Game*
   A real-time village-building and conquest game inspired by classics like *Tribal Wars* and *Travian*. Players manage economies, progress through 6 historical ages, train and upgrade 12 unit types, trade dynamically, form clans for shared defense, and engage in multi-phase tactical combat across a shared world map. Built with a server-authoritative backend to ensure fair play, accurate resource simulation, and reliable real-time actions.
 
 - **Conneck** — *Social Event & Community App*
